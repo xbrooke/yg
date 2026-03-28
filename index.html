@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>扫码添加「全案设计叶工」</title>
+  
+  <!-- SEO 与开放图谱 -->
+  <meta name="description" content="全案设计叶工，添加我了解详情~">
+  <meta name="keywords" content="设计,施工,全案设计">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="" id="og-url">
+  <meta property="og:title" content="全案设计叶工">
+  <meta property="og:description" content="全案设计叶工，添加我了解详情~">
+  <meta property="og:image" content="/img/icon.webp" id="og-image">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  
+  <!-- Twitter Card -->
+  <meta property="twitter:card" content="summary">
+  <meta property="twitter:url" content="" id="twitter-url">
+  <meta property="twitter:title" content="全案设计叶工">
+  <meta property="twitter:description" content="全案设计叶工，添加我了解详情~">
+  <meta property="twitter:image" content="/img/icon.webp" id="twitter-image">
+  
+  <link rel="stylesheet" href="./main.css">
+  <link rel="icon" type="image/x-icon" href="./img/icon.webp">
+  <link rel="apple-touch-icon" href="./img/icon.webp">
+  <meta name="apple-mobile-web-app-title" content="全案设计叶工">
+  <meta name="theme-color" content="#f8f9fa">
+  <script>
+    // 立即执行：检测系统主题，避免页面闪烁
+    (function() {
+      const savedTheme = localStorage.getItem('theme');
+      const isDarkMode = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const isWechat = /micromessenger/i.test(navigator.userAgent);
+      
+      // 确定最终主题
+      let theme = savedTheme;
+      if (!theme) {
+        theme = isWechat ? 'dark' : (isDarkMode ? 'dark' : 'light');
+      }
+      
+      // 立即应用主题
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+</head>
+<body>
+  <div class="wechatOA">
+    <!-- 主题切换开关 -->
+    <div class="theme-switch-container">
+      <button class="theme-switch" id="theme-switch" aria-label="切换深色模式" type="button">
+        <div class="switch-track">
+          <div class="switch-thumb"></div>
+        </div>
+      </button>
+    </div>
+    
+    <main class="wechat" role="main">
+      <section class="wechat-need-reply" id="wechat-need-reply" style="display: none;">
+        <h2 class="wechat-need-reply-front">添加全案设计叶工并回复</h2>
+        <p class="wechat-need-reply-back" id="wechat-need-reply-back">在线沟通设计</p>
+        <button class="wechat-need-reply-copybtn" id="wechat-need-reply-copybtn" aria-label="复制回复内容" type="button">
+          <span id="wechat-need-reply-text">隔空投送</span>
+          <img class="wechat-need-reply-copybtn-img" alt="" src="./img/icon.webp">
+        </button>
+      </section>
+      
+      <article class="wechat-card">
+        <img src="./img/qrcode.png" class="qrcode" alt="微信公众号二维码，扫描添加" id="wechat-qrcode" loading="eager" decoding="async">
+        <p class="tips">扫描二维码添加微信</p>
+        
+        <div class="wechatOA-card">
+          <img src="./img/icon.webp" class="wechatOA-head" alt="全案设计叶工头像" loading="lazy" decoding="async">
+          <div class="wechatOA-info">
+            <h3 class="wechatOA-name" id="wechatOA-name">全案设计叶工</h3>
+            <p class="wechatOA-description" id="wechatOA-description">承接设计与施工</p>
+          </div>
+        </div>
+        
+        <!-- 微信号显示和复制 -->
+        <div class="wechat-id-container">
+          <p class="wechat-id-label">微信 ID</p>
+          <div class="wechat-id-box">
+            <span class="wechat-id-text" id="wechat-id-display">Designer-y-e</span>
+            <button class="wechat-id-copy-btn" id="wechat-id-copy-btn" aria-label="复制微信号" type="button" title="一键复制到剪贴板">
+              <span id="wechat-id-copy-text">复制</span>
+            </button>
+          </div>
+        </div>
+        <!-- 微信跳转按钮 -->
+        <div class="wechat-jump-container">
+          <button id="wechat-jump-btn" class="wechat-jump-btn" aria-label="直接跳转到微信" type="button">
+            <span class="wechat-icon" aria-hidden="true">💬</span>
+            <span>直接跳转微信</span>
+          </button>
+          <p class="jump-tips">点击后将跳转至微信客户端</p>
+        </div>
+      </article>
+    </main>
+    
+    <footer class="footer">
+      <div class="social-links">
+        <a class="social-link xiaohongshu" href="https://www.xiaohongshu.com/user/profile/5c9451080000000010034d91?xsec_token=ABjh1DMQ546O-2E0OZESAn-WkzUtLDhF4fXlPn9FS1-oc%3D&xsec_source=pc_search" target="_blank" rel="noopener noreferrer" aria-label="小红书" title="关注小红书">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15h-2v-6h2v6zm3-6h2v6h-2v-6zm4 0h2v6h-2v-6zM9 7c0-.55.45-1 1-1s1 .45 1 1-.45 1-1 1-1-.45-1-1zm3 0c0-.55.45-1 1-1s1 .45 1 1-.45 1-1 1-1-.45-1-1z"/>
+          </svg>
+          <span>小红书</span>
+        </a>
+      </div>
+    </footer>
+  </div>
+  
+  <script src="./variables.js"></script>
+  <script src="./config.js"></script>
+  <script src="./main.js"></script>
+</body>
+</html>
